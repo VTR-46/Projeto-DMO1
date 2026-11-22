@@ -3044,6 +3044,7 @@ int drawable ic_voltar 0x7f07009b
 int drawable img_agachamento 0x7f07009c
 int drawable img_banner 0x7f07009d
 int drawable img_logo 0x7f07009e
+int drawable img_logo_min 0x7f0700ee
 int drawable img_mascote 0x7f07009f
 int drawable img_mascote_feminina 0x7f0700a0
 int drawable img_rosca 0x7f0700a1

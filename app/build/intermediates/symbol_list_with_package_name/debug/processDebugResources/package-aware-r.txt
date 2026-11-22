@@ -3045,6 +3045,7 @@ drawable ic_voltar
 drawable img_agachamento
 drawable img_banner
 drawable img_logo
+drawable img_logo_min
 drawable img_mascote
 drawable img_mascote_feminina
 drawable img_rosca

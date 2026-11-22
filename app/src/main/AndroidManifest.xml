@@ -4,7 +4,7 @@
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:dataExtractionRules="@xml/regras_backup"
-        android:icon="@drawable/ic_moveup"
+        android:icon="@drawable/img_logo_min"
         android:label="@string/nome_aplicativo"
         android:supportsRtl="true"
         android:theme="@style/Theme.MoveUP">
