@@ -9,16 +9,32 @@
     android:padding="16dp"
     tools:context=".telas.MainActivity"
     tools:theme="@style/Theme.MoveUP">
+
+    <ImageView
+        android:id="@+id/SettingView"
+        android:layout_width="60dp"
+        android:layout_height="50dp"
+        android:src="@tools:sample/avatars"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/settings" />
+
     <ImageView
         android:id="@+id/img_logo"
-        android:layout_width="0dp"
-        android:layout_height="64dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:src="@drawable/img_logo"
+        android:layout_width="309dp"
+        android:layout_height="70dp"
+        android:contentDescription="@string/nome_aplicativo"
         android:scaleType="fitCenter"
-        android:contentDescription="@string/nome_aplicativo"/>
+        android:src="@drawable/img_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
     <TextView
         android:id="@+id/tv_titulo"
         android:layout_width="0dp"

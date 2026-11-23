@@ -6,6 +6,7 @@
     <string name="buscar_exercicio">Buscar pelo nome</string>
     <string name="novo_exercicio">Novo exercício</string>
     <string name="titulo_detalhes">Detalhes do exercício</string>
+    <string name="titulo_detalhes2">Configurações</string>
     <string name="editar_exercicio">Editar exercício</string>
     <string name="excluir_exercicio">Excluir exercício</string>
     <string name="compartilhar_exercicio">Compartilhar exercício</string>
