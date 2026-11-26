@@ -53,6 +53,9 @@ class MainActivity : AppCompatActivity() {
         vinculacao.btnNovo.setOnClickListener {
             startActivity(Intent(this, CadastroActivity::class.java))
         }
+        vinculacao.SettingView.setOnClickListener {
+            startActivity(Intent(this, SettingActivity::class.java))
+        }
         vinculacao.btnTentarNovamente.setOnClickListener { carregarExercicios() }
     }
 

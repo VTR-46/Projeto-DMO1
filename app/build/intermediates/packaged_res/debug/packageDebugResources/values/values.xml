@@ -54,6 +54,7 @@
     <string name="tentar_novamente">Try again</string>
     <string name="texto_compartilhamento">%1$s — MoveUP\n%2$s\n\n%3$s</string>
     <string name="titulo_detalhes">Exercise details</string>
+    <string name="titulo_detalhes2">Settings</string>
     <string name="titulo_lista">Your exercises</string>
     <string name="valor_numerico">%1$d</string>
     <string name="voltar">Back</string>

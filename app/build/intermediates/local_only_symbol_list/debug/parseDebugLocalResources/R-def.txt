@@ -20,7 +20,12 @@ drawable img_logo_min
 drawable img_mascote
 drawable img_mascote_feminina
 drawable img_rosca
+drawable settings
+id SettingView
 id barra_titulo
+id barra_titulo2
+id bntLanguage
+id bntTheme
 id btn_compartilhar
 id btn_editar
 id btn_excluir
@@ -34,6 +39,7 @@ id et_descricao
 id et_nome
 id et_repeticoes
 id et_series
+id imageView
 id img_exercicio
 id img_logo
 id layout_principal
@@ -53,6 +59,7 @@ id tv_titulo
 layout activity_cadastro
 layout activity_detalhes
 layout activity_main
+layout activity_settings
 layout item_exercicio
 raw manter_imagens
 string abrir_site
@@ -100,6 +107,7 @@ string subtitulo_lista
 string tentar_novamente
 string texto_compartilhamento
 string titulo_detalhes
+string titulo_detalhes2
 string titulo_lista
 string valor_numerico
 string voltar

@@ -9,6 +9,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MoveUP">
         <activity
+            android:name=".telas.SettingActivity"
+            android:exported="false"/>
+        <activity
             android:name=".telas.CadastroActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize"/>

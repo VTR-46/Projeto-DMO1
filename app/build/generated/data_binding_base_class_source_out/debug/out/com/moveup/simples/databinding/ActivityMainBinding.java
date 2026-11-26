@@ -24,6 +24,9 @@ public final class ActivityMainBinding implements ViewBinding {
   private final ConstraintLayout rootView;
 
   @NonNull
+  public final ImageView SettingView;
+
+  @NonNull
   public final Button btnNovo;
 
   @NonNull
@@ -50,11 +53,13 @@ public final class ActivityMainBinding implements ViewBinding {
   @NonNull
   public final TextView tvTitulo;
 
-  private ActivityMainBinding(@NonNull ConstraintLayout rootView, @NonNull Button btnNovo,
-      @NonNull Button btnTentarNovamente, @NonNull EditText etBusca, @NonNull ImageView imgLogo,
-      @NonNull ConstraintLayout layoutPrincipal, @NonNull RecyclerView rvExercicios,
-      @NonNull TextView tvSituacao, @NonNull TextView tvSubtitulo, @NonNull TextView tvTitulo) {
+  private ActivityMainBinding(@NonNull ConstraintLayout rootView, @NonNull ImageView SettingView,
+      @NonNull Button btnNovo, @NonNull Button btnTentarNovamente, @NonNull EditText etBusca,
+      @NonNull ImageView imgLogo, @NonNull ConstraintLayout layoutPrincipal,
+      @NonNull RecyclerView rvExercicios, @NonNull TextView tvSituacao,
+      @NonNull TextView tvSubtitulo, @NonNull TextView tvTitulo) {
     this.rootView = rootView;
+    this.SettingView = SettingView;
     this.btnNovo = btnNovo;
     this.btnTentarNovamente = btnTentarNovamente;
     this.etBusca = etBusca;
@@ -93,6 +98,12 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.SettingView;
+      ImageView SettingView = ViewBindings.findChildViewById(rootView, id);
+      if (SettingView == null) {
+        break missingId;
+      }
+
       id = R.id.btn_novo;
       Button btnNovo = ViewBindings.findChildViewById(rootView, id);
       if (btnNovo == null) {
@@ -143,8 +154,9 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMainBinding((ConstraintLayout) rootView, btnNovo, btnTentarNovamente,
-          etBusca, imgLogo, layoutPrincipal, rvExercicios, tvSituacao, tvSubtitulo, tvTitulo);
+      return new ActivityMainBinding((ConstraintLayout) rootView, SettingView, btnNovo,
+          btnTentarNovamente, etBusca, imgLogo, layoutPrincipal, rvExercicios, tvSituacao,
+          tvSubtitulo, tvTitulo);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
