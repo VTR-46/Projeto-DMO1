@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.moveup.simples.app-mergeDebugResources-41:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "outputFile": "com.moveup.simples.app-mergeDebugResources-43:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\Lipes\\.gradle\\caches\\8.10.2\\transforms\\b632e2f68bbcdc598f6d1446edcddad8\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "source": "C:\\Users\\Marcia\\.gradle\\caches\\8.10.2\\transforms\\b632e2f68bbcdc598f6d1446edcddad8\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

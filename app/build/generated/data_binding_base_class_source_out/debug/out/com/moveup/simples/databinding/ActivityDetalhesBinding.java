@@ -36,6 +36,9 @@ public final class ActivityDetalhesBinding implements ViewBinding {
   public final Button btnExcluir;
 
   @NonNull
+  public final Button btnExecutar;
+
+  @NonNull
   public final Button btnSite;
 
   @NonNull
@@ -61,15 +64,17 @@ public final class ActivityDetalhesBinding implements ViewBinding {
 
   private ActivityDetalhesBinding(@NonNull ConstraintLayout rootView,
       @NonNull MaterialToolbar barraTitulo, @NonNull Button btnCompartilhar,
-      @NonNull Button btnEditar, @NonNull Button btnExcluir, @NonNull Button btnSite,
-      @NonNull ImageView imgExercicio, @NonNull ConstraintLayout layoutPrincipal,
-      @NonNull NestedScrollView rolagem, @NonNull TextView tvAvisoImagem,
-      @NonNull TextView tvDescricao, @NonNull TextView tvNome, @NonNull TextView tvResumo) {
+      @NonNull Button btnEditar, @NonNull Button btnExcluir, @NonNull Button btnExecutar,
+      @NonNull Button btnSite, @NonNull ImageView imgExercicio,
+      @NonNull ConstraintLayout layoutPrincipal, @NonNull NestedScrollView rolagem,
+      @NonNull TextView tvAvisoImagem, @NonNull TextView tvDescricao, @NonNull TextView tvNome,
+      @NonNull TextView tvResumo) {
     this.rootView = rootView;
     this.barraTitulo = barraTitulo;
     this.btnCompartilhar = btnCompartilhar;
     this.btnEditar = btnEditar;
     this.btnExcluir = btnExcluir;
+    this.btnExecutar = btnExecutar;
     this.btnSite = btnSite;
     this.imgExercicio = imgExercicio;
     this.layoutPrincipal = layoutPrincipal;
@@ -131,6 +136,12 @@ public final class ActivityDetalhesBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btn_executar;
+      Button btnExecutar = ViewBindings.findChildViewById(rootView, id);
+      if (btnExecutar == null) {
+        break missingId;
+      }
+
       id = R.id.btn_site;
       Button btnSite = ViewBindings.findChildViewById(rootView, id);
       if (btnSite == null) {
@@ -176,8 +187,8 @@ public final class ActivityDetalhesBinding implements ViewBinding {
       }
 
       return new ActivityDetalhesBinding((ConstraintLayout) rootView, barraTitulo, btnCompartilhar,
-          btnEditar, btnExcluir, btnSite, imgExercicio, layoutPrincipal, rolagem, tvAvisoImagem,
-          tvDescricao, tvNome, tvResumo);
+          btnEditar, btnExcluir, btnExecutar, btnSite, imgExercicio, layoutPrincipal, rolagem,
+          tvAvisoImagem, tvDescricao, tvNome, tvResumo);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

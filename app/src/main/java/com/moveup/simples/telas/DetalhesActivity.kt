@@ -40,6 +40,10 @@ class DetalhesActivity : AppCompatActivity() {
 
     private fun configurarBotoes() {
         vinculacao.barraTitulo.setNavigationOnClickListener { finish() }
+        vinculacao.btnExecutar.setOnClickListener {
+            val selecionado = exercicio ?: return@setOnClickListener
+            startActivity(Intent(this, ExecucaoActivity::class.java).putExtra(CHAVE_ID, selecionado.id))
+        }
         vinculacao.btnEditar.setOnClickListener {
             val selecionado = exercicio ?: return@setOnClickListener
             val intencao = Intent(this, CadastroActivity::class.java)

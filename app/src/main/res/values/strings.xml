@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="executar_exercicio">Perform exercise</string>
+    <string name="repeticoes_por_serie">%1$d repetitions per set</string>
+    <string name="progresso_series">Completed sets: %1$d/%2$d</string>
+    <string name="tempo_da_serie">Set time</string>
+    <string name="iniciar_serie">Start set</string>
+    <string name="retomar_serie">Resume set</string>
+    <string name="concluir_serie">Complete set</string>
+    <string name="execucao_concluida">Exercise completed!</string>
+    <string name="serie_em_andamento">Perform all repetitions, then tap Complete set.</string>
+    <string name="serie_pausada">Set paused. Resume when you are ready.</string>
+    <string name="orientacao_execucao">When you are ready, start the next set. Count your repetitions yourself.</string>
+    <string name="voltar_detalhes">Back to details</string>
     <string name="nome_aplicativo">MoveUP</string>
     <string name="titulo_lista">Your exercises</string>
     <string name="subtitulo_lista">Explore the library or create your own exercise.</string>

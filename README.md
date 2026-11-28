@@ -9,6 +9,9 @@ A primeira sincronização precisa de internet. O aplicativo funciona sem servid
 - A tela inicial apresenta quatro exercícios: agachamento com barra, rosca direta, supino reto e remada baixa.
 - Digite parte do nome para filtrar a lista. A busca ignora maiúsculas/minúsculas.
 - Toque no exercício para ver detalhes, editar, compartilhar, abrir um site ou excluir.
+- Nos detalhes, toque em **Executar exercício**. Inicie o cronômetro, realize as repetições indicadas e toque em **Concluir série** para aumentar o contador de séries concluídas.
+- Cada série tem seu próprio tempo: **Iniciar série** zera o cronômetro da próxima série. Ao completar todas, toque em **Voltar aos detalhes**.
+- Ao girar a tela ou colocar o aplicativo em segundo plano, a série é pausada sem perder o tempo e o progresso. Toque em **Retomar série** para continuar. Sair da tela encerra a sessão; abrir novamente começa do zero. O cadastro do exercício não é alterado.
 - Toque em **Novo exercício** para cadastrar nome, descrição, séries, repetições e uma imagem.
 - A descrição e a foto própria são opcionais; há uma imagem padrão.
 - Séries: 1 a 50. Repetições: 1 a 500. Nome obrigatório com até 80 caracteres.
@@ -24,6 +27,7 @@ A primeira sincronização precisa de internet. O aplicativo funciona sem servid
 | adaptador | `ExercicioAdapter.kt` | Preencher os itens do RecyclerView |
 | telas | `MainActivity.kt` | Lista, busca e acesso ao cadastro |
 | telas | `DetalhesActivity.kt` | Detalhes, edição, exclusão e Intents implícitas |
+| telas | `ExecucaoActivity.kt` | Cronômetro por série e progresso da execução atual |
 | telas | `CadastroActivity.kt` | Formulário compartilhado de inclusão e edição |
 | telas | `RecursosTela.kt` | Margens das barras do sistema e exibição de fotos |
 

@@ -1,26 +1,26 @@
 [
     {
-        "merged": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-mergeDebugResources-42:\\layout\\activity_main.xml",
-        "source": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-main-45:\\layout\\activity_main.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/activity_main.xml"
     },
     {
-        "merged": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-mergeDebugResources-42:\\layout\\activity_detalhes.xml",
-        "source": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-main-45:\\layout\\activity_detalhes.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/activity_execucao.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/activity_execucao.xml"
     },
     {
-        "merged": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-mergeDebugResources-42:\\layout\\activity_settings.xml",
-        "source": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-main-45:\\layout\\activity_settings.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/activity_cadastro.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/activity_cadastro.xml"
     },
     {
-        "merged": "com.moveup.simples.app-mergeDebugResources-42:/layout/activity_main.xml",
-        "source": "com.moveup.simples.app-main-45:/layout/activity_main.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/activity_detalhes.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/activity_detalhes.xml"
     },
     {
-        "merged": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-mergeDebugResources-42:\\layout\\activity_cadastro.xml",
-        "source": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-main-45:\\layout\\activity_cadastro.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/item_exercicio.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/item_exercicio.xml"
     },
     {
-        "merged": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-mergeDebugResources-42:\\layout\\item_exercicio.xml",
-        "source": "C:\\Users\\Lipes\\.gradle\\daemon\\8.10.2\\com.moveup.simples.app-main-45:\\layout\\item_exercicio.xml"
+        "merged": "com.moveup.simples.app-mergeDebugResources-44:/layout/activity_settings.xml",
+        "source": "com.moveup.simples.app-main-47:/layout/activity_settings.xml"
     }
 ]

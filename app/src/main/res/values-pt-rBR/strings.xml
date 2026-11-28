@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="executar_exercicio">Executar exercício</string>
+    <string name="repeticoes_por_serie">%1$d repetições por série</string>
+    <string name="progresso_series">Séries concluídas: %1$d/%2$d</string>
+    <string name="tempo_da_serie">Tempo da série</string>
+    <string name="iniciar_serie">Iniciar série</string>
+    <string name="retomar_serie">Retomar série</string>
+    <string name="concluir_serie">Concluir série</string>
+    <string name="execucao_concluida">Exercício concluído!</string>
+    <string name="serie_em_andamento">Realize todas as repetições e toque em Concluir série.</string>
+    <string name="serie_pausada">Série pausada. Retome quando estiver pronto.</string>
+    <string name="orientacao_execucao">Quando estiver pronto, inicie a próxima série. Conte suas repetições.</string>
+    <string name="voltar_detalhes">Voltar aos detalhes</string>
     <string name="nome_aplicativo">MoveUP</string>
     <string name="titulo_lista">Seus exercícios</string>
     <string name="subtitulo_lista">Explore a biblioteca ou crie seu exercício.</string>

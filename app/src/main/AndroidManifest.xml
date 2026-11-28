@@ -9,6 +9,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MoveUP">
         <activity
+            android:name=".telas.ExecucaoActivity"
+            android:exported="false"/>
+        <activity
             android:name=".telas.SettingActivity"
             android:exported="false"/>
         <activity
