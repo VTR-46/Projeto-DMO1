@@ -4,6 +4,8 @@ Gerenciador de exercícios de academia. Ideia do mesmo projeto WEB (HTML, JS) po
 
 A primeira sincronização precisa de internet. O aplicativo funciona sem servidor, login ou chaves de API. Seu identificador é `com.moveup.simples`, permitindo instalar esta versão ao lado da anterior, sem alterar os dados dela. Cada versão possui seu próprio banco.
 
+PROJETO EM HTML & JS: https://github.com/VTR-46/MoveUP
+
 ## Como usar
 
 - A tela inicial apresenta quatro exercícios: agachamento com barra, rosca direta, supino reto e remada baixa.
@@ -30,8 +32,6 @@ A primeira sincronização precisa de internet. O aplicativo funciona sem servid
 | telas | `ExecucaoActivity.kt` | Cronômetro por série e progresso da execução atual |
 | telas | `CadastroActivity.kt` | Formulário compartilhado de inclusão e edição |
 | telas | `RecursosTela.kt` | Margens das barras do sistema e exibição de fotos |
-
-Não são usados ViewModel, Repository, StateFlow, injeção de dependência ou fábricas de objetos de tela. As Activities chamam o DAO diretamente. O `ExercicioAdapter` usa a atualização simples com `notifyDataSetChanged()`, adequada ao catálogo pequeno deste trabalho.
 
 ## Requisitos atendidos no código
 
